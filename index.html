@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Lê Gia Nguyễn</title>
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            font-family: 'Segoe UI', Impact, Roboto, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .title {
+            color: #a78bfa;
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(167, 139, 250, 0.6), 3px 3px 0px #000;
+            text-align: center;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            width: 90%;
+            max-width: 420px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 18px 20px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            position: relative;
+        }
+
+        .btn:nth-child(odd) {
+            background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+            color: #fff;
+            border: 2px solid #7c3aed;
+            box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+        }
+
+        .btn:nth-child(odd):hover {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: #fff;
+            border-color: #a78bfa;
+            box-shadow: 0 0 20px rgba(167, 139, 250, 0.6);
+            transform: scale(1.03);
+        }
+
+        .btn:nth-child(even) {
+            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+            color: #a78bfa;
+            border: 2px solid #4f46e5;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn:nth-child(even):hover {
+            background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%);
+            color: #fff;
+            border-color: #a78bfa;
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="title">Lê Gia Nguyễn</div>
+
+    <div class="button-container">
+        <a href="https://legianguyen362007-art.github.io/Hosting/" target="_blank" class="btn">Giới Thiệu</a>
+        <a href="https://legianguyen362007-art.github.io/Trang-ng-Nh-p/" target="_blank" class="btn">Trang Đăng Nhập TVU</a>
+        <a href="https://legianguyen362007-art.github.io/Trang-ng-K-/" target="_blank" class="btn">Trang Đăng Ký
+        <a href="https://legianguyen362007-art.github.io/nhac/" target="_blank" class="btn">Danh Sách Nhạc</a>
+        <a href="https://legianguyen362007-art.github.io/tho/" target="_blank" class="btn">Thơ</a>
+        <a href="https://legianguyen362007-art.github.io/tgd-/" target="_blank" class="btn">Thế Giới Di Động</a>
+    </div>
+
+</body>
+</html>
